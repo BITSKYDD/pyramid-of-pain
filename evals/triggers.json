@@ -1,0 +1,10 @@
+{
+  "skill": "pyramid-of-pain",
+  "test_cases": [
+    {"input": "Build a Pyramid of Pain from this threat report", "should_trigger": true},
+    {"input": "Classify the indicators in this paste by Pyramid of Pain level", "should_trigger": true},
+    {"input": "Extract IoCs and rank them by adversary cost", "should_trigger": true},
+    {"input": "What is the weather today?", "should_trigger": false},
+    {"input": "Summarize this article", "should_trigger": false}
+  ]
+}

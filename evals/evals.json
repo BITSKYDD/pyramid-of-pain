@@ -1,0 +1,20 @@
+{
+  "skill": "pyramid-of-pain",
+  "test_cases": [
+    {
+      "name": "basic_ioc_report",
+      "input": "The malware used SHA256 abc123... and contacted 185.220.101.45 and evil-c2.example.com. It dropped a file at C:\\Windows\\Temp\\update.exe and used scheduled task 'WindowsUpdate'. The actor employed spearphishing with a malicious LNK and living-off-the-land via PowerShell.",
+      "assertions": ["Extracts hash, IP, domain, file path, scheduled task, and TTPs", "Places items in correct Pyramid levels", "Produces structured Pyramid output"]
+    },
+    {
+      "name": "ttp_heavy",
+      "input": "The group used T1566.001 spearphishing attachment followed by T1059.001 PowerShell and T1021.002 SMB lateral movement. No hashes or IPs were provided.",
+      "assertions": ["Places behavioral techniques under TTPs", "Notes absence of lower-level indicators", "Does not invent missing IoCs"]
+    },
+    {
+      "name": "tool_and_artifact",
+      "input": "Observed Cobalt Strike beacon communicating to update.microsoft-support[.]net. Registry key HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run was modified.",
+      "assertions": ["Classifies Cobalt Strike as Tools", "Classifies registry key as Network/Host artifacts", "Classifies domain as Domain names"]
+    }
+  ]
+}
